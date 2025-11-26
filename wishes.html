@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>24 Years of Love – Amma & Nanna ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Basic meta -->
+  <meta name="description" content="A world-class anniversary website built by Bala Maneesh & Chetan Mounish his parents, celebrating 24 years of love." />
+  <meta property="og:title" content="24 Years of Love – Amma & Nanna ❤️" />
+  <meta property="og:description" content="A cinematic, love-filled digital gift from their son, Bala Maneesh." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Linked CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background music (local file, starts after first click) -->
+  <audio id="bgMusic" loop>
+    <source src="bg-music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- LOADING OVERLAY -->
+  <div id="loadingOverlay">
+    <h1>Celebrating 24 Years of Love…</h1>
+    <p>Loading memories, blessings and love for Amma &amp; Nanna.</p>
+    <div class="loader-dots">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- BACKGROUND GLOWS & FLOATING HEARTS -->
+  <div class="glow"></div>
+  <div class="floating-layer" id="floatingLayer"></div>
+
+  <div class="wrapper">
+    <!-- NAVBAR -->
+    <header class="nav">
+      <div class="nav-logo">24 Years <span>❤</span></div>
+      <nav class="nav-links">
+        <a href="#letter">Letter</a>
+        <a href="#journey">Journey</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#memories">Memories</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="reveal">
+        <div class="badge">
+          <span class="dot"></span>
+          24 Years of Love
+        </div>
+
+        <h1>
+          <span class="highlight">Happy 24th Wedding Anniversary</span><br />
+          Amma &amp; Nanna ❤️
+        </h1>
+
+        <div class="typewriter" id="typewriter"></div>
+
+        <p class="hero-subtitle">
+          This website is my digital gift to you.  
+          Not just a page, but a record of what your love has done for me – how it
+          shaped my heart, my dreams and the person I’m becoming.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="btn primary" onclick="scrollToId('letter')">Read My Letter</button>
+          <button class="btn" onclick="scrollToId('journey')">See Your Journey</button>
+          <button class="btn" onclick="surpriseMode()">✨ Surprise ✨</button>
+        </div>
+
+        <p class="hero-meta">
+          Built by Bala Maneesh & Chetan Mounish.
+        </p>
+        <p class="hero-meta" id="marriageCounter"></p>
+        <p class="hero-meta" id="linkWishInfo"></p>
+      </div>
+
+      <div class="hero-photo-card reveal">
+        <div class="hero-photo-inner">
+          <!-- Main hero image (local file) -->
+          <img
+            src="hero.jpg"
+            alt="Amma and Nana smiling together"
+            class="hero-photo-img"
+          />
+          <p class="hero-caption">
+            “Two hearts, one journey, and the biggest blessing of my life.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LETTER SECTION -->
+    <section id="letter" class="reveal">
+      <h2 class="section-title">From Your Child, With All My Heart</h2>
+      <p class="section-subtitle">
+        These are words I always feel, but don’t always say out loud.  
+        So I kept them here – where they will never fade.
+      </p>
+
+      <div class="glass">
+        <p class="letter" id="letterText">
+          Dear <strong>Amma &amp; Nanna</strong>,<br /><br />
+          When I look back at these 24 years, I don’t just see time – I see your
+          sacrifices, your sleepless nights, your quiet prayers and your unshakable
+          belief in our family. You both taught me that love isn’t only in big
+          surprises; it is in the way you share food, the way you wait for each
+          other, and the way you stand together in every season.<br /><br />
+          Amma, your care is the warmest place I know. From “Tinnava?” to the way
+          you notice even the smallest change in my mood – you make me feel seen,
+          safe and understood.<br /><br />
+          Nana, your silence speaks love in a different language. The way you work,
+          plan, worry and protect us without asking for credit has shown me what
+          real responsibility and strength look like.<br /><br />
+          I am trying every day to become a person you can be proud of. One day I
+          want to give back at least a part of what you have given me – a life
+          where you can relax, travel, laugh freely and enjoy the happiness you
+          truly deserve.<br /><br />
+          Thank you for being my first teachers, my role models and my forever
+          blessing. I love you more than these words can ever say. ❤️
+        </p>
+
+        <p class="signature">
+          With endless love,<br />
+          <span>Bala Maneesh &amp; Chetan Mounish</span>
+        </p>
+
+        <div class="letter-actions">
+          <button class="btn" onclick="readLetter()">🔊 Read Letter Aloud</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY / TIMELINE -->
+    <section id="journey" class="reveal">
+      <h2 class="section-title">Your Journey in Moments</h2>
+      <p class="section-subtitle">
+        A small timeline of how your love grew stronger year after year.  
+        Not just dates – but milestones of the story that became our family.
+      </p>
+
+      <div class="glass">
+        <div class="timeline">
+          <div>
+            <div class="timeline-col-title">Early Years</div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">Year 1</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-text">
+                Two souls, one promise. A simple wedding, a hundred dreams and a brand new journey.
+              </div>
+            </div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">Year 6</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-text">
+                Turning a small house into a home. Learning, adjusting, laughing and growing together.
+              </div>
+            </div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">Year 12</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-text">
+                Balancing responsibilities, raising a child and still finding time to share inside jokes and smiles.
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="timeline-col-title">Stronger Together</div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">Year 18</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-text">
+                Standing shoulder to shoulder through challenges. Proving that love is not about perfection, but about support.
+              </div>
+            </div>
+
+            <div class="timeline-row">
+              <div class="timeline-year">Year 24</div>
+              <div class="timeline-dot"></div>
+              <div class="timeline-text">
+                Still together. Still in love. Still my biggest blessing.  
+                <strong>Happy 24th Marriage Day, Amma &amp; Nanna. ❤️</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="journey-actions">
+        <button class="btn primary" onclick="launchConfetti()">Celebrate Now 🎉</button>
+        <button class="btn" onclick="playJourneyStory()">▶ Play Journey Story</button>
+      </div>
+    </section>
+
+    <!-- GALLERY / SLIDESHOW -->
+    <section id="gallery" class="reveal">
+      <h2 class="section-title">Our Moments in Frames</h2>
+      <p class="section-subtitle">
+        A few glimpses of the journey you walked together.  
+        Real photos. Real smiles. Real love.
+      </p>
+
+      <div class="glass">
+        <div class="slideshow-container">
+          <!-- Slide 1 -->
+          <div class="slide active">
+            <img src="gallery1.jpg" alt="Memory 1" />
+            <div class="slide-caption">A beautiful family moment – small kids, big happiness.</div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="slide">
+            <img src="gallery2.jpg" alt="Memory 2" />
+            <div class="slide-caption">Growing together and celebrating every step.</div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="slide">
+            <img src="gallery3.jpg" alt="Memory 3" />
+            <div class="slide-caption">Temple blessings, prayers and gratitude for this journey.</div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="slide">
+            <img src="hero.jpg" alt="Memory 4" />
+            <div class="slide-caption">24 years later – still smiling, still together.</div>
+          </div>
+
+          <div class="slide-controls">
+            <button class="slide-btn" onclick="changeSlide(-1)">⟵ Previous</button>
+            <button class="slide-btn" onclick="changeSlide(1)">Next ⟶</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMORIES + AI / WISHES -->
+    <section id="memories" class="reveal">
+      <h2 class="section-title">Memories I Carry Forever</h2>
+      <p class="section-subtitle">
+        Some of these moments are small. But they are the ones that built my heart
+        – and taught me what love really looks like.
+      </p>
+
+      <div class="memories-grid">
+        <article class="memory-card">
+          <div class="memory-tag">Memory</div>
+          <div class="memory-title">Amma waiting with food</div>
+          <p class="memory-text">
+            No matter how late I came home, you kept food ready and asked
+            “Tinnava?” before anything else. That single question is my definition of care.
+          </p>
+        </article>
+
+        <article class="memory-card">
+          <div class="memory-tag">Memory</div>
+          <div class="memory-title">Nanna’s quiet strength</div>
+          <p class="memory-text">
+            You may not say many words, but the way you protect, plan and work for us silently
+            has taught me what responsibility really means.
+          </p>
+        </article>
+
+        <article class="memory-card">
+          <div class="memory-tag">Memory</div>
+          <div class="memory-title">Evening laughter</div>
+          <p class="memory-text">
+            Those random evenings when we all tease each other, tell stories and laugh until our
+            stomach hurts – that will always be my favourite place on Earth.
+          </p>
+        </article>
+
+        <article class="memory-card">
+          <div class="memory-tag">Dream</div>
+          <div class="memory-title">For your future</div>
+          <p class="memory-text">
+            My dream is simple: work hard, build something big and give you both a life
+            where you can finally relax, travel and enjoy everything you missed for our sake.
+          </p>
+        </article>
+      </div>
+
+      <!-- AI-style Wish Helper -->
+      <div class="ai-box">
+        <div class="ai-box-label">AI-style wish helper</div>
+        <div class="ai-input-row">
+          <input
+            id="aiName"
+            class="ai-input"
+            type="text"
+            placeholder="Your name (e.g., Cousin, Friend...)"
+          />
+          <input
+            id="aiBaseWish"
+            class="ai-input"
+            type="text"
+            placeholder="Short wish (e.g., Happy anniversary!)"
+          />
+          <button class="btn" onclick="generateBlessing()">Generate full wish</button>
+          <button class="btn" onclick="speakGeneratedBlessing()">🔊 Speak wish</button>
+        </div>
+        <div id="aiOutput" class="ai-output"></div>
+      </div>
+
+      <!-- Blessing wall -->
+      <div class="ai-box" style="margin-top:1rem;">
+        <div class="ai-box-label">Blessing wall for Amma &amp; Nana</div>
+        <div class="ai-input-row">
+          <input
+            id="wallName"
+            class="ai-input"
+            type="text"
+            placeholder="Your name"
+          />
+          <input
+            id="wallMessage"
+            class="ai-input"
+            type="text"
+            placeholder="Type your blessing for Amma &amp; Nana"
+          />
+          <button class="btn" onclick="addBlessing()">Add blessing</button>
+          <button class="btn" onclick="speakLastBlessing()">🔊 Play last</button>
+        </div>
+
+        <div class="blessing-controls">
+          <div>
+            <strong>Search:</strong>
+            <input
+              id="blessingSearch"
+              class="ai-input blessing-search-input"
+              placeholder="Search by name or text"
+              oninput="renderBlessings()"
+            />
+          </div>
+          <div>
+            <strong>Filter mood:</strong>
+            <span class="badge-filter" id="moodFilterChips"></span>
+          </div>
+        </div>
+
+        <ul id="blessingList" class="blessing-list"></ul>
+
+        <div class="keyword-cloud" id="keywordCloud"></div>
+
+        <div class="blessing-actions">
+          <button class="btn" onclick="downloadBlessings()">📥 Download all blessings</button>
+          <button class="btn" onclick="clearBlessings()">🗑️ Clear (this device only)</button>
+          <button class="btn" onclick="summarizeBlessings()">✨ Summarize blessings</button>
+        </div>
+        <div id="summaryOutput" class="ai-output" style="margin-top:0.4rem;"></div>
+      </div>
+
+      <!-- Wish link generator -->
+      <div class="ai-box" style="margin-top:1rem;">
+        <div class="ai-box-label">Create a shareable wish link</div>
+        <div class="ai-input-row">
+          <input
+            id="linkWishMessage"
+            class="ai-input"
+            type="text"
+            placeholder="Special wish to embed in link"
+          />
+          <button class="btn" onclick="generateWishLink()">Generate link</button>
+        </div>
+        <div id="linkWishOutput" class="ai-output"></div>
+      </div>
+
+      <div class="share-row">
+        <button class="btn primary" onclick="shareWhatsApp()">Share this website on WhatsApp</button>
+      </div>
+
+      <div class="quote-card">
+        <p class="quote-text" id="quoteText">
+          “If I ever become a good human being, it will be because I was raised by the two of you.”
+        </p>
+        <p class="quote-sub" id="quoteSub">
+          Thank you for being my first home, my first teachers and my forever inspiration.
+        </p>
+      </div>
+    </section>
+
+    <footer class="reveal">
+      Made with <span class="heart">❤</span> by your proud child,
+      <strong>Bala Maneesh & Chetan Mounish</strong>.<br>
+      May this page inspire more children to celebrate their parents with love and technology.
+    </footer>
+  </div>
+
+  <!-- Linked JS -->
+  <script src="script.js" defer></script>
+</body>
+</html>
